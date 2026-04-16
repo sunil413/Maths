@@ -1,0 +1,17 @@
+num_og = int(input(""))
+num = num_og
+prime_factors = []
+for i in range(2,int(num/2) + 1):
+    while num % i == 0 :
+        num = num / i
+        prime_factors.append(i)
+    
+    
+    
+
+    
+    
+    
+print(prime_factors)
+print(f"{num_og} = {prime_factors[0]} * {prime_factors[1]} * {prime_factors[2]
+}")
